@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ganti CONTOH-DOMAIN.co.id dengan domain perusahaan sebelum dipublikasikan. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/"/>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/layanan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/layanan.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/layanan.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/layanan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/layanan.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/layanan.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/organisasi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/organisasi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/organisasi.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/organisasi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/organisasi.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/organisasi.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/keberlanjutan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/keberlanjutan.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/keberlanjutan.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/keberlanjutan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/keberlanjutan.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/keberlanjutan.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/media.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/media.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/media.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/media.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/media.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/media.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/karir.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/karir.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/karir.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/karir.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/karir.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/karir.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/kontak.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/kontak.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/kontak.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/kontak.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/kontak.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/kontak.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/legal.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/legal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/legal.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/tautan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/tautan.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/tautan.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://CONTOH-DOMAIN.co.id/id/tautan.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://CONTOH-DOMAIN.co.id/tautan.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://CONTOH-DOMAIN.co.id/id/tautan.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url><loc>https://CONTOH-DOMAIN.co.id/zh/layanan.html</loc></url>
+  <url><loc>https://CONTOH-DOMAIN.co.id/zh/organisasi.html</loc></url>
+  <url><loc>https://CONTOH-DOMAIN.co.id/zh/keberlanjutan.html</loc></url>
+  <url><loc>https://CONTOH-DOMAIN.co.id/zh/media.html</loc></url>
+  <url><loc>https://CONTOH-DOMAIN.co.id/zh/karir.html</loc></url>
+  <url><loc>https://CONTOH-DOMAIN.co.id/zh/kontak.html</loc></url>
+  <url><loc>https://CONTOH-DOMAIN.co.id/zh/legal.html</loc></url>
+  <url><loc>https://CONTOH-DOMAIN.co.id/zh/tautan.html</loc></url>
+</urlset>
