@@ -19,6 +19,7 @@ admin/index.html      Login + panel admin untuk mengubah isi halaman
 assets/css/style.css  Gaya dasar, responsif, dan aturan cetak
 assets/img/           Foto kapal dan logo
 assets/js/            site-edit.js, site-search.js, site-ui.js (tombol WhatsApp & ke atas),
+                      site-popup.js (popup peringatan penipuan, tampil tiap halaman dibuka),
                       admin.js, admin-data.js, pas-data.js (data tamu + konten), admin-crud.js
 tools/                Skrip pembuat ulang admin-data.js (opsional, perlu Node)
 404.html              Halaman "tidak ditemukan" dua bahasa

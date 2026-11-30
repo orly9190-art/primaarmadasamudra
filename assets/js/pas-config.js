@@ -17,5 +17,6 @@ window.PAS_CONFIG = window.PAS_CONFIG || {};
 (function (c) {
   if (c.apiUrl === undefined) c.apiUrl = '';      // contoh: 'https://script.google.com/macros/s/AKfy.../exec'
   if (c.waNumber === undefined) c.waNumber = '';  // nomor WhatsApp, mis. '628123456789'. Kosong = tombol tidak muncul.
+  if (c.popupPeringatan === undefined) c.popupPeringatan = true; // popup peringatan penipuan; false = dimatikan
   if (c.submitUrl === undefined) c.submitUrl = ''; // (lama) layanan formulir lain; tidak dipakai bila apiUrl diisi
 })(window.PAS_CONFIG);
