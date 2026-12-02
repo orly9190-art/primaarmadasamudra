@@ -144,4 +144,14 @@
       td.appendChild(a);
     });
   });
+
+  /* ---------- 6. shortcut membuka halaman login: Alt + Shift + L ---------- */
+  d.addEventListener('keydown', function (e) {
+    if (!e.altKey || !e.shiftKey || e.ctrlKey || e.metaKey) return;
+    if (e.code !== 'KeyL' && (e.key || '').toLowerCase() !== 'l') return;
+    e.preventDefault();
+    var a = d.querySelector('a[href$="admin/index.html"]');
+    var url = a ? a.href : new URL((/\/(id|zh)\//.test(g.location.pathname) ? '../' : '') + 'admin/index.html', g.location.href).href;
+    g.location.href = url;
+  });
 })(window, document);

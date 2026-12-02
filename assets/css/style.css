@@ -197,3 +197,7 @@ html[lang="zh-CN"] p, html[lang="zh-CN"] li { line-height: 1.85; }
   .pas-hdr > .pas-nav::-webkit-scrollbar { display: none; }
   .pas-hdr > .pas-nav a { flex: none; white-space: nowrap; padding: 9px 0 8px !important; font-size: 14.5px !important; scroll-snap-align: start; }
 }
+
+/* Tombol Login disembunyikan dari tampilan publik. Elemen & tautannya tetap ada;
+   halaman login dibuka lewat shortcut keyboard Alt + Shift + L (lihat site-ui.js). */
+a[data-noedit][href$="admin/index.html"] { display: none !important; }
