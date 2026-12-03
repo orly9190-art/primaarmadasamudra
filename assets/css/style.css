@@ -201,3 +201,10 @@ html[lang="zh-CN"] p, html[lang="zh-CN"] li { line-height: 1.85; }
 /* Tombol Login disembunyikan dari tampilan publik. Elemen & tautannya tetap ada;
    halaman login dibuka lewat shortcut keyboard Alt + Shift + L (lihat site-ui.js). */
 a[data-noedit][href$="admin/index.html"] { display: none !important; }
+
+/* ---------- banner halaman: foto selebar penuh, posisi diatur per halaman ---------- */
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* kartu foto armada (tug & barge) di timeline: tampilkan rasio asli, tidak terpotong */
+.tl-sum-img { height: auto; aspect-ratio: 16 / 9; }
+@media (max-width: 420px) { .tl-sum-img { height: auto; } }
